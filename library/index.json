@@ -1,0 +1,159 @@
+{
+  "note": "Synergy scene library. Clean AI room scenes (no text). Only status=approved may be used in posts/ads. Product photos are never AI-made; scenes are labelled 'Illustrative AI scene'. Reuse: not within 60 days of last_used.",
+  "scenes": [
+    {
+      "id": "home-theatre-night",
+      "file": "library/scenes/home-theatre-night.jpg",
+      "theme": "home_theatre",
+      "description": "Dedicated home theatre at night: starry ceiling, recliners, projector, floorstanders",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-21",
+      "status": "pending",
+      "check": "Faint second screen-like shape on the ceiling behind the projector",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "living-room-cinema",
+      "file": "library/scenes/living-room-cinema.jpg",
+      "theme": "living_room_cinema",
+      "description": "Living-room cinema: pull-down screen, compact projector, sofa, evening lamp light",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-21",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "outdoor-terrace-dusk",
+      "file": "library/scenes/outdoor-terrace-dusk.jpg",
+      "theme": "outdoor_audio",
+      "description": "Villa terrace at dusk: fire pit lounge, eave speakers, outdoor TV, hills",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-21",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "multiroom-kitchen-morning",
+      "file": "library/scenes/multiroom-kitchen-morning.jpg",
+      "theme": "multi_room",
+      "description": "Open kitchen/dining in the morning: in-ceiling speakers, wireless speaker, control panel",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-21",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "family-media-gaming",
+      "file": "library/scenes/family-media-gaming.jpg",
+      "theme": "media_gaming",
+      "description": "Family media/gaming room: big TV, soundbar, LED backlight, sofa",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-21",
+      "status": "pending",
+      "check": "Game car on the TV resembles a well-known brand's sports car: avoid for ads",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "hifi-listening-room",
+      "file": "library/scenes/hifi-listening-room.jpg",
+      "theme": "hifi_listening",
+      "description": "Hi-fi listening room: walnut floorstanders, turntable, vinyl, leather chair",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-21",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "daylight-projector-room",
+      "file": "library/scenes/daylight-projector-room.jpg",
+      "theme": "projector_daylight",
+      "description": "Daylight media room: ALR screen with cricket, UST projector, bookshelf speakers",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-21",
+      "status": "pending",
+      "check": "Boundary boards on the screen carry blurry unreadable lettering",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    }
+  ]
+}
