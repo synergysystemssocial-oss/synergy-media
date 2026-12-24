@@ -154,6 +154,661 @@
       "approved_by": null,
       "last_used": null,
       "used_in": []
+    },
+    {
+      "id": "hifi-room-1",
+      "file": "library/scenes/hifi-room-1.jpg",
+      "theme": "hifi_listening",
+      "description": "Hi-fi music room: floorstanders, turntable, vinyl",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "hifi-room-2",
+      "file": "library/scenes/hifi-room-2.jpg",
+      "theme": "hifi_listening",
+      "description": "Hi-fi music room: floorstanders, turntable, vinyl",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "hifi-room-3",
+      "file": "library/scenes/hifi-room-3.jpg",
+      "theme": "hifi_listening",
+      "description": "Hi-fi music room: floorstanders, turntable, vinyl",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "living-day-1",
+      "file": "library/scenes/living-day-1.jpg",
+      "theme": "living_room_cinema",
+      "description": "Bright living room with TV and floorstanders, daytime",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "living-day-2",
+      "file": "library/scenes/living-day-2.jpg",
+      "theme": "living_room_cinema",
+      "description": "Bright living room with TV and floorstanders, daytime",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "living-evening-1",
+      "file": "library/scenes/living-evening-1.jpg",
+      "theme": "living_room_cinema",
+      "description": "Living-room movie night, evening",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "living-evening-2",
+      "file": "library/scenes/living-evening-2.jpg",
+      "theme": "living_room_cinema",
+      "description": "Living-room movie night, evening",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "living-evening-3",
+      "file": "library/scenes/living-evening-3.jpg",
+      "theme": "living_room_cinema",
+      "description": "Living-room movie night, evening",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "multiroom-bedroom-1",
+      "file": "library/scenes/multiroom-bedroom-1.jpg",
+      "theme": "multi_room",
+      "description": "Bedroom/study with in-ceiling speakers",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "multiroom-bedroom-2",
+      "file": "library/scenes/multiroom-bedroom-2.jpg",
+      "theme": "multi_room",
+      "description": "Bedroom/study with in-ceiling speakers",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "multiroom-living-1",
+      "file": "library/scenes/multiroom-living-1.jpg",
+      "theme": "multi_room",
+      "description": "Open living/dining with in-ceiling speakers and wireless speaker",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "multiroom-living-2",
+      "file": "library/scenes/multiroom-living-2.jpg",
+      "theme": "multi_room",
+      "description": "Open living/dining with in-ceiling speakers and wireless speaker",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "multiroom-living-3",
+      "file": "library/scenes/multiroom-living-3.jpg",
+      "theme": "multi_room",
+      "description": "Open living/dining with in-ceiling speakers and wireless speaker",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "outdoor-dusk-1",
+      "file": "library/scenes/outdoor-dusk-1.jpg",
+      "theme": "outdoor_audio",
+      "description": "Farmhouse lawn/patio party at dusk with outdoor speakers and screen",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "outdoor-dusk-2",
+      "file": "library/scenes/outdoor-dusk-2.jpg",
+      "theme": "outdoor_audio",
+      "description": "Farmhouse lawn/patio party at dusk with outdoor speakers and screen",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "outdoor-dusk-3",
+      "file": "library/scenes/outdoor-dusk-3.jpg",
+      "theme": "outdoor_audio",
+      "description": "Farmhouse lawn/patio party at dusk with outdoor speakers and screen",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "outdoor-pool-1",
+      "file": "library/scenes/outdoor-pool-1.jpg",
+      "theme": "outdoor_audio",
+      "description": "Villa poolside deck, sunny afternoon, outdoor speakers",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "outdoor-pool-2",
+      "file": "library/scenes/outdoor-pool-2.jpg",
+      "theme": "outdoor_audio",
+      "description": "Villa poolside deck, sunny afternoon, outdoor speakers",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "projector-day-1",
+      "file": "library/scenes/projector-day-1.jpg",
+      "theme": "projector_daylight",
+      "description": "Daylight media room with projector screen",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "projector-day-2",
+      "file": "library/scenes/projector-day-2.jpg",
+      "theme": "projector_daylight",
+      "description": "Daylight media room with projector screen",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "theatre-alt-1",
+      "file": "library/scenes/theatre-alt-1.jpg",
+      "theme": "home_theatre",
+      "description": "Compact home theatre, dim blue/amber glow",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "theatre-alt-2",
+      "file": "library/scenes/theatre-alt-2.jpg",
+      "theme": "home_theatre",
+      "description": "Compact home theatre, dim blue/amber glow",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "theatre-night-1",
+      "file": "library/scenes/theatre-night-1.jpg",
+      "theme": "home_theatre",
+      "description": "Dedicated home theatre at night",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "theatre-night-2",
+      "file": "library/scenes/theatre-night-2.jpg",
+      "theme": "home_theatre",
+      "description": "Dedicated home theatre at night",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "theatre-night-3",
+      "file": "library/scenes/theatre-night-3.jpg",
+      "theme": "home_theatre",
+      "description": "Dedicated home theatre at night",
+      "ratio": "3:4",
+      "size": [
+        1760,
+        2336
+      ],
+      "crops": [
+        "4:5",
+        "1:1"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "v-hifi-1",
+      "file": "library/scenes/v-hifi-1.jpg",
+      "theme": "hifi_listening",
+      "description": "Vertical: hi-fi corner",
+      "ratio": "9:16",
+      "size": [
+        1536,
+        2720
+      ],
+      "crops": [
+        "9:16"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "v-living-1",
+      "file": "library/scenes/v-living-1.jpg",
+      "theme": "living_room_cinema",
+      "description": "Vertical: living-room movie night",
+      "ratio": "9:16",
+      "size": [
+        1536,
+        2720
+      ],
+      "crops": [
+        "9:16"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "TV shows two AI-drawn people in a film-like scene: check before use (looks like a movie still)",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "v-multiroom-1",
+      "file": "library/scenes/v-multiroom-1.jpg",
+      "theme": "multi_room",
+      "description": "Vertical: open kitchen with in-ceiling speakers",
+      "ratio": "9:16",
+      "size": [
+        1536,
+        2720
+      ],
+      "crops": [
+        "9:16"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "v-outdoor-1",
+      "file": "library/scenes/v-outdoor-1.jpg",
+      "theme": "outdoor_audio",
+      "description": "Vertical: terrace at dusk",
+      "ratio": "9:16",
+      "size": [
+        1536,
+        2720
+      ],
+      "crops": [
+        "9:16"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
+    },
+    {
+      "id": "v-theatre-1",
+      "file": "library/scenes/v-theatre-1.jpg",
+      "theme": "home_theatre",
+      "description": "Vertical: home theatre at night",
+      "ratio": "9:16",
+      "size": [
+        1536,
+        2720
+      ],
+      "crops": [
+        "9:16"
+      ],
+      "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
+      "created": "2026-12-24",
+      "status": "pending",
+      "check": "",
+      "approved_by": null,
+      "last_used": null,
+      "used_in": []
     }
   ]
 }
