@@ -1,0 +1,63 @@
+{
+ "item": "c3a1732418",
+ "title": "GP520",
+ "brand": "BenQ",
+ "page": "https://www.benq.com/en-in/projector/cinema/gp520.html",
+ "credit": "Image courtesy of BenQ",
+ "photos": [
+  {
+   "file": "samples/c3a1732418/1.jpg",
+   "source": "https://image.benq.com/is/image/benqco/gp520-right30?$ResponsivePreset$",
+   "origin": "meta",
+   "alt": "",
+   "sha256": "fe0ceec0f8225f6256a886d45c8d92b3c1c1b36cd3ba399c37f207513e44b594",
+   "bytes": 112586,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c3a1732418/2.jpg",
+   "source": "https://image.benq.com/is/image/benqco/gp520-smart-image-1?$ResponsivePreset$",
+   "origin": "gallery",
+   "alt": "benq gp520 projector with smart image alignment, featuring auto focus, auto 2d keystone, rotation, obstacle avoidance, screen fit, image reposition, and digital zoom for precise, hassle-free setup.",
+   "sha256": "8ac6d597301b2ab74fb98a78c5a81a14ba93152b550ba9d873f7087dd94bc8ca",
+   "bytes": 153318,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c3a1732418/3.jpg",
+   "source": "https://image.benq.com/is/image/benqco/gp520-speac?$ResponsivePreset$",
+   "origin": "gallery",
+   "alt": "benq gp520 projector key features: 4k uhd hdr10+ picture quality, 98% rec.709 color coverage with cinematiccolor, built-in netflix, 2600 ansi lumens, auto cinema mode with ambient light adaption, wall color correction, distance-based adjustment, intelligent setup with auto focus, auto 2d keystone, obstacle avoidance, screen fit, and digital zoom, 12w x2 speakers with cinematicsound, hdmi 2.1 with allm, memc, and usb-c/dp alt mode for video display and device charging.",
+   "sha256": "39411c18dc5cacc4078313692b8c7104066dc529e857b48f174dd88f8514ad96",
+   "bytes": 167942,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c3a1732418/4.jpg",
+   "source": "https://image.benq.com/is/image/benqco/gp520-moments-movie?$ResponsivePreset$",
+   "origin": "gallery",
+   "alt": "romantic movie times for two",
+   "sha256": "c2ee570199ecd04773f569e9d3e0acd3b71d1e7353abaf299fe9b2051f992ab6",
+   "bytes": 260572,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c3a1732418/5.jpg",
+   "source": "https://image.benq.com/is/image/benqco/gp520-moments-game?$ResponsivePreset$",
+   "origin": "gallery",
+   "alt": "epic solo gaming adventures",
+   "sha256": "4770032f215f83d20e6792331aa8ced0bd0ec8c146b9a150e30442b5b3ff8cea",
+   "bytes": 274519,
+   "uploaded": 201
+  },
+  {
+   "file": "samples/c3a1732418/6.jpg",
+   "source": "https://image.benq.com/is/image/benqco/gp520-entertainment?$ResponsivePreset$",
+   "origin": "gallery",
+   "alt": "benq gp520 projector for gaming with hdmi 2.1, allm auto low latency mode for optimized gameplay on ps5, xbox series x, nintendo switch, and more. features wi-fi 6.0 for greater bandwidth and bluetooth 5.2 for enhanced transmission stability.",
+   "sha256": "6d75bb9c6b5dbce5e2357a2f018374944fafe71efc1201a48dbabf5281efb49c",
+   "bytes": 213061,
+   "uploaded": 201
+  }
+ ]
+}
