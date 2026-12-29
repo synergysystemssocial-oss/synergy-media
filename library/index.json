@@ -611,11 +611,13 @@
       ],
       "source": "kling-image-v4_0 (Kamal's Kling Pro, 2 credits)",
       "created": "2026-12-24",
-      "status": "pending",
+      "status": "approved",
       "check": "",
-      "approved_by": null,
-      "last_used": null,
-      "used_in": []
+      "approved_by": "Punit (WhatsApp Approve all, 29 Dec)",
+      "last_used": "2026-12-31",
+      "used_in": [
+        "7262d958ba"
+      ]
     },
     {
       "id": "theatre-alt-2",
